@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo List - Nindy</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Todo List</h1>
+
+    <div class="form-group">
+      <input id="todo-input" type="text" placeholder="Add a todo..." />
+      <input id="date-input" type="date" />
+      <button id="add-btn">+</button>
+    </div>
+
+    <div class="actions">
+      <button id="filter-btn" class="filter">FILTER</button>
+      <button id="delete-all-btn" class="delete-all">DELETE ALL</button>
+    </div>
+
+    <table class="todo-table">
+      <thead>
+        <tr>
+          <th>TASK</th>
+          <th>DUE DATE</th>
+          <th>STATUS</th>
+          <th>ACTION</th>
+        </tr>
+      </thead>
+      <tbody id="todo-list">
+        <tr class="no-task">
+          <td colspan="4">No task found</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+/* === Reset dasar === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #0b0d19;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* === Container utama === */
+.container {
+  background-color: #1e2235;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 480px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.container h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+/* === Form input === */
+.form-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"] {
+  background-color: #0b0d19;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem;
+  flex: 1;
+  outline: none;
+}
+
+.form-group button {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.form-group button:hover {
+  background-color: #4338ca;
+  transform: scale(1.05);
+}
+
+/* === Tombol aksi === */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.actions button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: transform 0.2s ease;
+}
+
+.actions button:hover {
+  transform: scale(1.05);
+}
+
+.filter {
+  background-color: #374151;
+  color: white;
+}
+
+.filter:hover {
+  background-color: #4b5563;
+}
+
+.delete-all {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.delete-all:hover {
+  background-color: #4338ca;
+}
+
+/* === Tabel todo === */
+.todo-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #0b0d19;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.todo-table th,
+.todo-table td {
+  text-align: center;
+  padding: 0.6rem;
+  border-bottom: 1px solid #2d2f3b;
+}
+
+.todo-table th {
+  color: #9ca3af;
+  font-size: 0.6rem;
+  background-color: #1b1f2b;
+}
+
+.todo-table td {
+  font-size: 0.9rem;
+}
+
+.todo-table tr:hover td {
+  background-color: #252a3a;
+}
+
+.todo-table button {
+  border: none;
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  color: white;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: transform 0.2s ease;
+}
+
+.todo-table button:hover {
+  transform: scale(1.1);
+}
+
+.done-btn {
+  background-color: #10b981;
+}
+
+.done-btn:hover {
+  background-color: #059669;
+}
+
+.delete-btn {
+  background-color: #ef4444;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.no-task td {
+  text-align: center;
+  color: #6b7280;
+}
